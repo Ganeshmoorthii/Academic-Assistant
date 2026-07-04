@@ -1,4 +1,5 @@
 from fastapi import FastAPI
+from app.config import OPENROUTER_API_KEY
 
 app = FastAPI(title="Academic AI Assistant")
 
@@ -6,5 +7,5 @@ app = FastAPI(title="Academic AI Assistant")
 @app.get("/")
 def root():
     return {
-        "message": "Academic AI Assistant API is running"
+        print(OPENROUTER_API_KEY[:15] + "...")
     }
