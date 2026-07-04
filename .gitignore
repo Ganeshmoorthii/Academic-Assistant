@@ -1,0 +1,23 @@
+# Python
+backend/.venv/
+__pycache__/
+*.pyc
+
+# Environment
+.env
+
+# Node
+**/node_modules/
+
+# Angular
+dist/
+
+# ChromaDB
+backend/chroma_db/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
