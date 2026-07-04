@@ -132,6 +132,11 @@ student_document = build_student_document()
 documents = subject_documents + semester_documents + student_document
 
 
+def load_documents():
+    """Public entry point for other modules (embedder, ingest, etc.)."""
+    return documents
+
+
 if __name__ == "__main__":
     print(f"Loaded {len(subject_documents)} subject documents")
     print(f"Loaded {len(semester_documents)} semester summary documents")
