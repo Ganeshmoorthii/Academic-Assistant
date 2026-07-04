@@ -1,0 +1,59 @@
+[
+  {
+    "semester": 1,
+    "credits_registered": 22.0,
+    "gpa": 9.0,
+    "cgpa_through_this_semester": 9.0,
+    "cumulative_credits": 22.0
+  },
+  {
+    "semester": 2,
+    "credits_registered": 26.0,
+    "gpa": 8.231,
+    "cgpa_through_this_semester": 8.583,
+    "cumulative_credits": 48.0
+  },
+  {
+    "semester": 3,
+    "credits_registered": 23.0,
+    "gpa": 7.957,
+    "cgpa_through_this_semester": 8.381,
+    "cumulative_credits": 71.0
+  },
+  {
+    "semester": 4,
+    "credits_registered": 24.0,
+    "gpa": 7.792,
+    "cgpa_through_this_semester": 8.232,
+    "cumulative_credits": 95.0,
+    "has_estimated_grades": true
+  },
+  {
+    "semester": 5,
+    "credits_registered": 34.0,
+    "gpa": 7.588,
+    "cgpa_through_this_semester": 8.062,
+    "cumulative_credits": 129.0
+  },
+  {
+    "semester": 6,
+    "credits_registered": 38.0,
+    "gpa": 8.0,
+    "cgpa_through_this_semester": 8.048,
+    "cumulative_credits": 167.0
+  },
+  {
+    "semester": 7,
+    "credits_registered": 21.0,
+    "gpa": 8.143,
+    "cgpa_through_this_semester": 8.059,
+    "cumulative_credits": 188.0
+  },
+  {
+    "semester": 8,
+    "credits_registered": 10.0,
+    "gpa": 10.0,
+    "cgpa_through_this_semester": 8.157,
+    "cumulative_credits": 198.0
+  }
+]

@@ -1,0 +1,443 @@
+[
+  {
+    "semester": 1,
+    "subject_code": "PH3151",
+    "grade": "A+",
+    "result": "PASS"
+  },
+  {
+    "semester": 1,
+    "subject_code": "CY3151",
+    "grade": "A",
+    "result": "PASS"
+  },
+  {
+    "semester": 1,
+    "subject_code": "HS3152",
+    "grade": "A",
+    "result": "PASS"
+  },
+  {
+    "semester": 1,
+    "subject_code": "MA3151",
+    "grade": "O",
+    "result": "PASS"
+  },
+  {
+    "semester": 1,
+    "subject_code": "GE3152",
+    "grade": "A",
+    "result": "PASS"
+  },
+  {
+    "semester": 1,
+    "subject_code": "GE3151",
+    "grade": "A+",
+    "result": "PASS"
+  },
+  {
+    "semester": 1,
+    "subject_code": "GE3172",
+    "grade": "O",
+    "result": "PASS"
+  },
+  {
+    "semester": 1,
+    "subject_code": "BS3171",
+    "grade": "O",
+    "result": "PASS"
+  },
+  {
+    "semester": 1,
+    "subject_code": "GE3171",
+    "grade": "A+",
+    "result": "PASS"
+  },
+  {
+    "semester": 2,
+    "subject_code": "HS3252",
+    "grade": "B",
+    "result": "PASS"
+  },
+  {
+    "semester": 2,
+    "subject_code": "MA3251",
+    "grade": "B+",
+    "result": "PASS"
+  },
+  {
+    "semester": 2,
+    "subject_code": "PH3256",
+    "grade": "A",
+    "result": "PASS"
+  },
+  {
+    "semester": 2,
+    "subject_code": "BE3251",
+    "grade": "A",
+    "result": "PASS"
+  },
+  {
+    "semester": 2,
+    "subject_code": "GE3251",
+    "grade": "O",
+    "result": "PASS"
+  },
+  {
+    "semester": 2,
+    "subject_code": "CS3251",
+    "grade": "B+",
+    "result": "PASS"
+  },
+  {
+    "semester": 2,
+    "subject_code": "GE3252",
+    "grade": "B+",
+    "result": "PASS"
+  },
+  {
+    "semester": 2,
+    "subject_code": "GE3271",
+    "grade": "O",
+    "result": "PASS"
+  },
+  {
+    "semester": 2,
+    "subject_code": "CS3271",
+    "grade": "A+",
+    "result": "PASS"
+  },
+  {
+    "semester": 2,
+    "subject_code": "GE3272",
+    "grade": "O",
+    "result": "PASS"
+  },
+  {
+    "semester": 3,
+    "subject_code": "MA3354",
+    "grade": "B+",
+    "result": "PASS"
+  },
+  {
+    "semester": 3,
+    "subject_code": "CS3351",
+    "grade": "A",
+    "result": "PASS"
+  },
+  {
+    "semester": 3,
+    "subject_code": "CS3352",
+    "grade": "B+",
+    "result": "PASS"
+  },
+  {
+    "semester": 3,
+    "subject_code": "CS3301",
+    "grade": "B+",
+    "result": "PASS"
+  },
+  {
+    "semester": 3,
+    "subject_code": "CS3391",
+    "grade": "B+",
+    "result": "PASS"
+  },
+  {
+    "semester": 3,
+    "subject_code": "CS3311",
+    "grade": "O",
+    "result": "PASS"
+  },
+  {
+    "semester": 3,
+    "subject_code": "CS3381",
+    "grade": "O",
+    "result": "PASS"
+  },
+  {
+    "semester": 3,
+    "subject_code": "CS3361",
+    "grade": "O",
+    "result": "PASS"
+  },
+  {
+    "semester": 3,
+    "subject_code": "GE3361",
+    "grade": "O",
+    "result": "PASS"
+  },
+  {
+    "semester": 4,
+    "subject_code": "GE3451",
+    "grade": "A",
+    "result": "PASS",
+    "estimated": false
+  },
+  {
+    "semester": 4,
+    "subject_code": "NM1022",
+    "grade": "A+",
+    "result": "PASS",
+    "estimated": false
+  },
+  {
+    "semester": 4,
+    "subject_code": "CS3401",
+    "grade": "B+",
+    "result": "PASS",
+    "estimated": true
+  },
+  {
+    "semester": 4,
+    "subject_code": "CS3451",
+    "grade": "B+",
+    "result": "PASS",
+    "estimated": true
+  },
+  {
+    "semester": 4,
+    "subject_code": "CS3452",
+    "grade": "B+",
+    "result": "PASS",
+    "estimated": true
+  },
+  {
+    "semester": 4,
+    "subject_code": "CS3461",
+    "grade": "O",
+    "result": "PASS",
+    "estimated": true
+  },
+  {
+    "semester": 4,
+    "subject_code": "CS3481",
+    "grade": "O",
+    "result": "PASS",
+    "estimated": true
+  },
+  {
+    "semester": 4,
+    "subject_code": "CS3491",
+    "grade": "A",
+    "result": "PASS",
+    "estimated": true
+  },
+  {
+    "semester": 4,
+    "subject_code": "CS3492",
+    "grade": "B+",
+    "result": "PASS",
+    "estimated": true
+  },
+  {
+    "semester": 5,
+    "subject_code": "CB3491",
+    "grade": "B+",
+    "result": "PASS"
+  },
+  {
+    "semester": 5,
+    "subject_code": "CCS335",
+    "grade": "B+",
+    "result": "PASS"
+  },
+  {
+    "semester": 5,
+    "subject_code": "CCS336",
+    "grade": "B+",
+    "result": "PASS"
+  },
+  {
+    "semester": 5,
+    "subject_code": "CCS336",
+    "grade": "B+",
+    "result": "PASS"
+  },
+  {
+    "semester": 5,
+    "subject_code": "CCS345",
+    "grade": "A",
+    "result": "PASS"
+  },
+  {
+    "semester": 5,
+    "subject_code": "CCS369",
+    "grade": "B+",
+    "result": "PASS"
+  },
+  {
+    "semester": 5,
+    "subject_code": "CCS369",
+    "grade": "B+",
+    "result": "PASS"
+  },
+  {
+    "semester": 5,
+    "subject_code": "CS3501",
+    "grade": "A",
+    "result": "PASS"
+  },
+  {
+    "semester": 5,
+    "subject_code": "CS3551",
+    "grade": "A",
+    "result": "PASS"
+  },
+  {
+    "semester": 5,
+    "subject_code": "CS3591",
+    "grade": "A",
+    "result": "PASS"
+  },
+  {
+    "semester": 5,
+    "subject_code": "MX3084",
+    "grade": "A",
+    "result": "PASS"
+  },
+  {
+    "semester": 5,
+    "subject_code": "SB8026",
+    "grade": "O",
+    "result": "PASS"
+  },
+  {
+    "semester": 6,
+    "subject_code": "CCS334",
+    "grade": "A",
+    "result": "PASS"
+  },
+  {
+    "semester": 6,
+    "subject_code": "CCS337",
+    "grade": "A",
+    "result": "PASS"
+  },
+  {
+    "semester": 6,
+    "subject_code": "CCS350",
+    "grade": "A",
+    "result": "PASS"
+  },
+  {
+    "semester": 6,
+    "subject_code": "CCS355",
+    "grade": "A",
+    "result": "PASS"
+  },
+  {
+    "semester": 6,
+    "subject_code": "CCS355",
+    "grade": "A",
+    "result": "PASS"
+  },
+  {
+    "semester": 6,
+    "subject_code": "CCS355",
+    "grade": "A",
+    "result": "PASS"
+  },
+  {
+    "semester": 6,
+    "subject_code": "CCS356",
+    "grade": "A",
+    "result": "PASS"
+  },
+  {
+    "semester": 6,
+    "subject_code": "CCS364",
+    "grade": "A",
+    "result": "PASS"
+  },
+  {
+    "semester": 6,
+    "subject_code": "CCS370",
+    "grade": "B+",
+    "result": "PASS"
+  },
+  {
+    "semester": 6,
+    "subject_code": "CCS370",
+    "grade": "B+",
+    "result": "PASS"
+  },
+  {
+    "semester": 6,
+    "subject_code": "CS3691",
+    "grade": "A",
+    "result": "PASS"
+  },
+  {
+    "semester": 6,
+    "subject_code": "IVA017",
+    "grade": "O",
+    "result": "PASS"
+  },
+  {
+    "semester": 6,
+    "subject_code": "MX3089",
+    "grade": "A+",
+    "result": "PASS"
+  },
+  {
+    "semester": 6,
+    "subject_code": "SB8015",
+    "grade": "O",
+    "result": "PASS"
+  },
+  {
+    "semester": 7,
+    "subject_code": "CCS341",
+    "grade": "A",
+    "result": "PASS"
+  },
+  {
+    "semester": 7,
+    "subject_code": "CCW331",
+    "grade": "A",
+    "result": "PASS"
+  },
+  {
+    "semester": 7,
+    "subject_code": "CS3711",
+    "grade": "O",
+    "result": "PASS"
+  },
+  {
+    "semester": 7,
+    "subject_code": "GE3754",
+    "grade": "A",
+    "result": "PASS"
+  },
+  {
+    "semester": 7,
+    "subject_code": "GE3791",
+    "grade": "B+",
+    "result": "PASS"
+  },
+  {
+    "semester": 7,
+    "subject_code": "OML351",
+    "grade": "B+",
+    "result": "PASS"
+  },
+  {
+    "semester": 7,
+    "subject_code": "OPE353",
+    "grade": "A",
+    "result": "PASS"
+  },
+  {
+    "semester": 7,
+    "subject_code": "SB8067",
+    "grade": "O",
+    "result": "PASS"
+  },
+  {
+    "semester": 8,
+    "subject_code": "CS3811",
+    "grade": "O",
+    "result": "PASS"
+  }
+]
