@@ -1,0 +1,52 @@
+<div class="chat-wrapper">
+  <header class="chat-header">
+    <h1>Academic Assistant</h1>
+    <p>Ask about your grades, credits, GPA, or CGPA.</p>
+  </header>
+
+  <div class="chat-log">
+    @for (message of messages(); track $index) {
+      <div class="message" [class.user]="message.role === 'user'" [class.assistant]="message.role === 'assistant'">
+        <div class="bubble">{{ message.text }}</div>
+
+        @if (message.sources && message.sources.length) {
+          <div class="sources">
+            @for (source of message.sources; track $index) {
+              <span class="source-chip">
+                @if (source.subject_code) {
+                  {{ source.subject_code }} (Sem {{ source.semester }})
+                } @else if (source.type === 'semester_summary') {
+                  Semester {{ source.semester }} summary
+                } @else {
+                  {{ source.type }}
+                }
+              </span>
+            }
+          </div>
+        }
+      </div>
+    }
+
+    @if (loading()) {
+      <div class="message assistant">
+        <div class="bubble typing">Thinking...</div>
+      </div>
+    }
+
+    @if (error()) {
+      <div class="error-banner">{{ error() }}</div>
+    }
+  </div>
+
+  <form class="chat-input" (ngSubmit)="send()">
+    <input
+      type="text"
+      name="query"
+      placeholder="e.g. What is my CGPA in semester 6?"
+      [ngModel]="query()"
+      (ngModelChange)="query.set($event)"
+      autocomplete="off"
+    />
+    <button type="submit" [disabled]="loading()">Send</button>
+  </form>
+</div>
